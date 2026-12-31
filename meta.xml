@@ -1,0 +1,11 @@
+<meta>
+	<info name="dgswiki" description="/dgswiki：DGS4 游戏内开发手册，支持富文本、搜索和示例" type="script" />
+	<script src="articles.lua" type="client" />
+	<script src="functionpage.lua" type="client" />
+	<script src="document.lua" type="client" />
+	<script src="catalog.lua" type="client" />
+	<script src="client.lua" type="client" />
+	<file src="functions.json" download="false" />
+	<file src="groups.json" download="false" />
+	<min_mta_version server="1.6.0-9.22790" client="1.6.0-9.22600" />
+</meta>
